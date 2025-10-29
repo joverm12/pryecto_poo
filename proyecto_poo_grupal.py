@@ -231,4 +231,5 @@ def simular_sistema():
             print("Opción no válida o no disponible en su estado actual.")
 
 # Ejecutar la simulación
+
 simular_sistema()
